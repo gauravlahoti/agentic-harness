@@ -31,8 +31,10 @@ def test_s14_ac29_the_guide_is_compact_on_a_phone() -> None:
     assert "@media (max-width: 600px)" in PHONE
     assert ".guide-orb { position: absolute;" in PHONE
     assert ".tour-timeline { order: -1; flex: 0 0 100%;" in PHONE
-    assert ".tour-icon { width: 36px; height: 36px; }" in PHONE
-    assert ".tour-exit { width: 36px; height: 36px;" in PHONE  # an icon, the words hidden
+    assert ".tour-icon { width: 30px; height: 30px; }" in PHONE  # slim on purpose (your review)
+    assert ".tour-exit { width: 30px; height: 30px;" in PHONE  # an icon, the words hidden
+    # ...but a thumb still finds them: each control answers taps about 34 x 42 px.
+    assert 'content: ""; position: absolute; inset: -12px -2px 0; }' in PHONE
     assert ".tour-countdown:empty { display: none; }" in PHONE
 
 

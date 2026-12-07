@@ -2772,6 +2772,11 @@ html:has(body.tour-mode) { scroll-padding-bottom: 200px; }
   .tour-main { flex: 1; min-width: 0; height: 30px; font-size: 12px; }
   .tour-exit { width: 30px; height: 30px; justify-content: center; gap: 0; margin-left: 0; padding: 0; font-size: 0; }
   .tour-exit svg { width: 13px; height: 13px; }
+  /* Same slim look, bigger fingertip: each control also answers taps 12 px above its ring (up
+     over the gap and the timeline, which takes no taps) and 2 px either side (the gap is 5 px, so
+     neighbours never overlap), about 34 x 42 px. Not below: .guide-talk clips there. */
+  .tour-icon, .tour-main, .tour-exit { position: relative; }
+  .tour-icon::after, .tour-main::after, .tour-exit::after { content: ""; position: absolute; inset: -12px -2px 0; }
   .tour-countdown:empty { display: none; }
 }
 
