@@ -457,3 +457,4 @@ Icons: 🧪 test · 👀 you watch it · 📄 file · 🔑 needs key · Status: 
 | 2026-11-14 | D-216 (your idea): `{lit:row}` marks make the Harness pane row glow as the voice explains it (Context step: files, skills, window, summarize, prune). 662 offline tests. Local review before deploy. |
 | 2026-11-14 | D-217 (your review): the voice highlight covers steps 4 to 8 (17 pane rows); Memory wakes from the grey when the voice names the long-term facts. 663 offline tests. Local review before deploy. |
 | 2026-11-14 | D-218 (your review): below 1100 px the lit pane row shows as a card above the guide, so phones get the highlight too. 666 offline tests. Local review before deploy. |
+| 2026-12-07 | Phone tap areas: the 30 px tour controls stay the same size on screen but answer taps in about 34 x 42 px (an invisible `::after`), so a thumb does not miss them when the tour is opened from an Instagram DM. Not deployed yet. |
