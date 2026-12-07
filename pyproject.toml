@@ -9,11 +9,11 @@ authors = [
 ]
 requires-python = ">=3.12"
 dependencies = [
-    "anthropic>=2.8.0",
-    "fastapi>=0.162.2",
-    "google-genai>=3.0.0,<4",   # capped: a young API; a new major version must be adopted on purpose
+    "anthropic>=2.17.0",
+    "fastapi>=0.165.1",
+    "google-genai>=3.7.0,<4",   # capped: a young API; a new major version must be adopted on purpose
     "python-dotenv>=1.2.4",
-    "uvicorn>=0.54.0",
+    "uvicorn>=0.55.0",
 ]
 
 [project.urls]
@@ -23,7 +23,7 @@ Repository = "https://github.com/gauravlahoti/agentic-harness"
 agentic-harness = "agentic_harness.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.11.21,<0.12.0"]
+requires = ["uv_build>=0.13.12,<0.14.0"]
 build-backend = "uv_build"
 
 [tool.uv]
@@ -31,16 +31,16 @@ default-groups = ["dev", "evals"]  # `make setup` installs DeepEval for the eval
 
 [dependency-groups]
 dev = [
-    "httpx>=0.28.1",
+    "httpx>=0.29.0",
     "mypy>=2.4.1",
     "pre-commit>=4.7.0",
     "pytest>=9.2.0",
-    "pytest-asyncio>=1.4.1.post1",
+    "pytest-asyncio>=1.5.0",
     "pytest-cov>=7.1.0",
-    "ruff>=0.17.4",
+    "ruff>=0.17.6",
 ]
 evals = [
-    "deepeval>=4.3.3,<5",
+    "deepeval>=4.3.7,<5",
 ]
 
 # ── Lint + format ────────────────────────────────────────────────────────────
